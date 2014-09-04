@@ -1,6 +1,6 @@
 # comandos
 
-# Encabezados
+* Encabezados
 # Hola          H1
 ## Hola         H2
 ### Hola        H3
