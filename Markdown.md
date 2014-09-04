@@ -1,6 +1,6 @@
 # comandos
 
-Encabezados
+### Encabezados
 #          H1
 ##         H2
 ###        H3
@@ -8,5 +8,6 @@ Encabezados
 #####      H5
 ######     H6
 Sintaxis: H1(# Hola)  
-          H2(## Hola)   
+          H2(## Hola)  
+ 
           
