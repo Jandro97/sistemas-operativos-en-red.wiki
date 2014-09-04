@@ -1,4 +1,5 @@
 # comandos
 
 * Encabezados
-   h1 Ej: # hola
+   h1 Ej:
+          # hola
