@@ -1,10 +1,11 @@
 # comandos
 
-* Encabezados
-# Hola          H1
-## Hola         H2
-### Hola        H3
-#### Hola       H4
-##### Hola      H5
-###### Hola     H6
+Encabezados
+#          H1
+##         H2
+###        H3
+####       H4
+#####      H5
+######     H6
+
           
