@@ -7,4 +7,5 @@ Las versiones normales suelen tener un soporte de **9 meses**,mientras que las L
 * **Significado Memoria SWAP**: Tambien conocido como memoria virtual, la diferencia entre memoria real y la virtual es que la virtual almacena los datos en una unidad de almacenamiento mientras que la real en un modulo de memoria.  
 *¿Para que me sirve esto?*  
 Esto sirve para que cuando la memoria real esta llena, el sistema copia parte del contenido de esta directamente en este espacio de memoria    
-significado Maas
+significado Maas  
+significado lvn
