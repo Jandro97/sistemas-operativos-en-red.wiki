@@ -11,3 +11,4 @@
 * **Reboot**: Este comando reinicia el ordenador.  
 
 * **Shutdown**: Comando que permite cerrar el sistema en modo seguro.  
+
