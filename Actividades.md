@@ -18,3 +18,16 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Los comandos shutdown y reboot pueden utilizarse para lo mismo?* Si, porque reboot sirve para reiniciar y shutdown poniéndole la configuración -r también lo reiniciaría.  
 * *¿Que hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?* Un sistema de gestión de paquetes  
 * *¿Como podemos saber que puertos estan abiertos en un equipo Linux Server?* Utilizando el comando netstat  
+* *¿Que paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con windows?* Los paquetes de Samba  
+* *¿Es necesario reiniciar el equipo tras instalar Samba?* No es necesario  
+* *¿Que significa CUPS?*  Common UNIX Printing System en español sistema de impresión común de UNIX  
+* *¿Es lo mismo iniciar sesión en modo local que en modo remoto?* No, porque no tiene las mismas herramientas  
+* *¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?* SSH  
+* *¿Que herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?* OpenSSH Server  
+* *¿Es lo mismo iniciar sesión con telnet que con SHH?* No, porque aunque sean similares con SSH es mas seguro ya que todas las comunicaciones viajan de manera incriptada, aparte telnet utiliza el puerto 23 y SSH el puerto 22   
+* *Si iniciamos sesión con un usuario estandar de forma remota en Linux Server,¿podremos instalar software en Linux Server?* No, solo es el administrador quien podrá si se encuentra de forma física en el equipo   
+* *Si eliminamos un grupo,¿que ocurre con los usuarios que pertenecen al mismo?* Que se van del grupo pero los usuarios siguen existiendo  
+* *¿Que comandos se utiliza para gestionar contraseñas?* Los comandos change y passwd  
+* *¿Que características tienen los usuarios que pertenecen al grupo admin?* los invitados tendran de forma predeterminada el mismo acceso que los del grupo Usuarios pero se puede cambiar por el usuario configurado en la instalación del SO  
+* *¿Puede un grupo contener otros grupos?* no  
+* *¿Puede tener un usuario dos entradas en el fichero /etc/passwd?* no  
