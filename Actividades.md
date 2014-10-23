@@ -8,6 +8,7 @@ Desventajas con servidor: si se rompe deja de dar servicios a los ordenadores y 
 * Ventajas:rendimiento y tasas de transferencia bastantes superiores al Ext3, sistema de ficheros de mayor tamaño, comprobación de ficheros mas rápida...   
 Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarrollo.  
 * Pueden gestionar: Ext2, Ext3, Fat16, Fat32, HFS, HSF+, JFS, SWAP, NTFS, ReiserFS, Reiser4, UFS, XFS.  
+* 
 
 # Tema 7  
 1. *¿Puede iniciar root sesion en el equipo directamente?* Si  
