@@ -11,4 +11,11 @@
 * **Reboot**: Este comando reinicia el ordenador.  
 
 * **Shutdown**: Comando que permite cerrar el sistema en modo seguro.  
+  
+* **grep**: Selecciona y muestra las líneas de los archivos que coincidan con la cadena o patrón previamente dados.  
+Las opciones que tiene este comando son:   
+| Comando | Acción |
+|---------|--------|
+|   -A    | gg     |  
+
 
