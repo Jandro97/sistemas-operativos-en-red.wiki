@@ -34,6 +34,9 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Puede tener un usuario dos entradas en el fichero /etc/passwd?* no  
   
 # Tema 8
-1. *¿Que nombre recibe el servicio de samba?* Antiguamente SMB (Server Message Block), actualmente CIFS (Common Internet File System)  
-* *
+1. *¿Que nombre recibe el servicio de Samba?* Antiguamente SMB (Server Message Block), actualmente CIFS (Common Internet File System)  
+* *¿Es necesario reiniciar el equipo cuando terminamos de instalar Samba?* En teoria con reiniciar los servicios bastaría aunque es más cómodo reiniciar el equipo  
+* *¿Es necesario el paquete smbclient en el servidor Linux?* Si, porque ahi es donde se almacena la informacion de los clientes  
+ 
+ 
  
