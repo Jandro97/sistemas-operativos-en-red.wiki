@@ -32,3 +32,8 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Que características tienen los usuarios que pertenecen al grupo admin?* los invitados tendran de forma predeterminada el mismo acceso que los del grupo Usuarios pero se puede cambiar por el usuario configurado en la instalación del SO  
 * *¿Puede un grupo contener otros grupos?* no  
 * *¿Puede tener un usuario dos entradas en el fichero /etc/passwd?* no  
+  
+# Tema 8
+1. *¿Que nombre recibe el servicio de samba?* Antiguamente SMB (Server Message Block), actualmente CIFS (Common Internet File System)  
+* *
+ 
