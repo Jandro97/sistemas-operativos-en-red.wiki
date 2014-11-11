@@ -37,6 +37,10 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 1. *¿Que nombre recibe el servicio de Samba?* Antiguamente SMB (Server Message Block), actualmente CIFS (Common Internet File System)  
 * *¿Es necesario reiniciar el equipo cuando terminamos de instalar Samba?* En teoria con reiniciar los servicios bastaría aunque es más cómodo reiniciar el equipo  
 * *¿Es necesario el paquete smbclient en el servidor Linux?* Si, porque ahi es donde se almacena la informacion de los clientes  
+* *¿Se puede administrar Samba sin instalar SWAT?* Si pero dentro de un entrono de comandos  
+* *La contraseña root para administrar SWAT,¿Tiene que ser obligatoriamente la misma que la que se utiliza para entrar en el sistema?* No  
+* *¿Que usuarios pueden hacer que en un equipo Linux se convierta en controladora de dominio?* los administradores  
+* *¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?
  
  
  
