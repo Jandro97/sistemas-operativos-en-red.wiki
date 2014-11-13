@@ -40,7 +40,8 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Se puede administrar Samba sin instalar SWAT?* Si pero dentro de un entrono de comandos  
 * *La contraseña root para administrar SWAT,¿Tiene que ser obligatoriamente la misma que la que se utiliza para entrar en el sistema?* No  
 * *¿Que usuarios pueden hacer que en un equipo Linux se convierta en controladora de dominio?* los administradores  
-* *¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?
+* *¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?* directamente desde samba se puede cambiar  
+* *¿De que forma
  
  
  
