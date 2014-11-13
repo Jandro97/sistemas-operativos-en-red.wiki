@@ -41,7 +41,15 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *La contraseña root para administrar SWAT,¿Tiene que ser obligatoriamente la misma que la que se utiliza para entrar en el sistema?* No  
 * *¿Que usuarios pueden hacer que en un equipo Linux se convierta en controladora de dominio?* los administradores  
 * *¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?* directamente desde samba se puede cambiar  
-* *¿De que forma
+* *¿De que forma se puede administrar SWAT desde otro equipo en la red?* Conectandote por ssh  
+* *¿En que ubicación podemos encontrar el fichero de configuración smb.conf de samba?* en /etc/samba/smb.conf  
+* *¿Que indican los caracteres # y ; en el fichero smb.conf?* La # quiere decir que la linea es un comentario y si tiene ; quiere decir que esa linea esta inactiva  
+* *¿Que significa cada una de las partes de esta linea: http://localhost:901?*  
+* *¿Puede cualquier usuario administrar Samba?* No solo el administrador  
+* *¿en que parte de swat podemos modificar la configuración del servidor samba?* en configuration files, smb.conf  
+* *¿Que significa cada uno de los siguientes parámetros en el fichero smb.conf?* **workgroups** grupo de trabajo, **netbios name** nombre de la maquina, **security** la seguridad que queremos, **preferred master**  controla si Samba es un examinador principal de listas principal para su grupo de trabajo, **domain logons**  
+* *¿como se reinician los servicios de samba?* [root@ localhost ~]# /etc/init.d/smb restart  
+* *¿Que entrada del fichero smb.conf se utiliza para habilitar el inicio de sesión de usuarios en el controlador de dominio?*
  
  
  
