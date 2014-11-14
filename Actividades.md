@@ -4,18 +4,20 @@ Desventajas con servidor: si se rompe deja de dar servicios a los ordenadores y 
 *  Si, cualquier distribución de Linux Ubuntu puede servir como servidor.  
 * Requisitos minimos Ubuntu server: *consola*:256 MB de memoria, 2 Gb de espacio en HDD, AMD o Intel de 64-32 bits.  
  *Gráfico*:512 MB de memoria,  4 Gb de espacio en HDD, targeta grafica VGA, monitor de 800x600, AMD o Intel de 64-32 bits.  
-* Utilizaríamos Ext2 o Ext3.  
+* Utilizaríamos Ext3 o Ext4.  
 * Ventajas:rendimiento y tasas de transferencia bastantes superiores al Ext3, sistema de ficheros de mayor tamaño, comprobación de ficheros mas rápida...   
 Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarrollo.  
 * Pueden gestionar: Ext2, Ext3, Fat16, Fat32, HFS, HSF+, JFS, SWAP, NTFS, ReiserFS, Reiser4, UFS, XFS.  
-* 
+*  
+10.que de forma manual puedes configurar mas cosas: particionado, paquetes...  
+15.No, hay que poner contraseña  
 
 # Tema 7  
 1. *¿Puede iniciar root sesion en el equipo directamente?* Si  
 * *¿Que significa un $ al final del prompt del simbolo del sistema en Linux?* Que estamos trabajando como un usuario sin privilegios  
 * *¿Y si aparece el carácter #?* Que estamos trabajando como root  
 * *Di almenos dos formas de apagar el equipo si hemos iniciado sesion como root.* shutdown y poweroff  
-* *¿Puede cualquier usuario programar el apagado del S.O.?* Si  
+* *¿Puede cualquier usuario programar el apagado del S.O.?* No 
 * *¿Los comandos shutdown y reboot pueden utilizarse para lo mismo?* Si, porque reboot sirve para reiniciar y shutdown poniéndole la configuración -r también lo reiniciaría.  
 * *¿Que hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?* Un sistema de gestión de paquetes  
 * *¿Como podemos saber que puertos estan abiertos en un equipo Linux Server?* Utilizando el comando netstat  
@@ -23,14 +25,14 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Es necesario reiniciar el equipo tras instalar Samba?* No es necesario  
 * *¿Que significa CUPS?*  Common UNIX Printing System en español sistema de impresión común de UNIX  
 * *¿Es lo mismo iniciar sesión en modo local que en modo remoto?* No, porque no tiene las mismas herramientas  
-* *¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?* SSH  
-* *¿Que herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?* OpenSSH Server  
+* *¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?* SSH y telnet   
+* *¿Que herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?* OpenSSH Server y putty    
 * *¿Es lo mismo iniciar sesión con telnet que con SHH?* No, porque aunque sean similares con SSH es mas seguro ya que todas las comunicaciones viajan de manera incriptada, aparte telnet utiliza el puerto 23 y SSH el puerto 22   
 * *Si iniciamos sesión con un usuario estandar de forma remota en Linux Server,¿podremos instalar software en Linux Server?* No, solo es el administrador quien podrá si se encuentra de forma física en el equipo   
 * *Si eliminamos un grupo,¿que ocurre con los usuarios que pertenecen al mismo?* Que se van del grupo pero los usuarios siguen existiendo  
 * *¿Que comandos se utiliza para gestionar contraseñas?* Los comandos change y passwd  
-* *¿Que características tienen los usuarios que pertenecen al grupo admin?* los invitados tendran de forma predeterminada el mismo acceso que los del grupo Usuarios pero se puede cambiar por el usuario configurado en la instalación del SO  
-* *¿Puede un grupo contener otros grupos?* no  
+* *¿Que características tienen los usuarios que pertenecen al grupo admin?* los invitados tendran de forma predeterminada el mismo acceso que los del grupo Usuarios pero se puede cambiar por el usuario configurado en la instalación del SO. pueden tener los mismos privilegios  
+* *¿Puede un grupo contener otros grupos?* si  
 * *¿Puede tener un usuario dos entradas en el fichero /etc/passwd?* no  
   
 # Tema 8
@@ -50,6 +52,8 @@ Desventajas: Tiene muchos bugs debido a que aun esta en fase temprana de desarro
 * *¿Que significa cada uno de los siguientes parámetros en el fichero smb.conf?* **workgroups** grupo de trabajo, **netbios name** nombre de la maquina, **security** la seguridad que queremos, **preferred master**  controla si Samba es un examinador principal de listas principal para su grupo de trabajo, **domain logons**  
 * *¿como se reinician los servicios de samba?* [root@ localhost ~]# /etc/init.d/smb restart  
 * *¿Que entrada del fichero smb.conf se utiliza para habilitar el inicio de sesión de usuarios en el controlador de dominio?*
- 
+20. mediante comandos y desde el propio samba  
+25.sudo mount -t cifs //nombre equipo/nombre recurso compartido y punto de montaje  
+30.no
  
  
