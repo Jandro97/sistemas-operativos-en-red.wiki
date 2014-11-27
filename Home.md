@@ -1,1 +1,1 @@
-Welcome to the sistemas-operativos-en-red wiki!
+Bienvenido a la maravillosa wiki de sistemas operativos en red !
