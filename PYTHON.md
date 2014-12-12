@@ -12,6 +12,9 @@
 * **sqrt** Raiz cuadrada  
   
 # Encadenaciones  
-* **Con +**:  
+* **Con +** :  
 ![](http://i.gyazo.com/f83ddf630e79c0cbaf34d7dc8a578f7e.png)  
-* **Con ,**:  
+* **Con ,** :  
+![](http://i.gyazo.com/c5d5c1a260f06adfbcc711be7eac64ae.png)  
+* **Con %** :  
+![](http://i.gyazo.com/235bb7818984f9ed3fb479c1ec2e01f0.png)  
