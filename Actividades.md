@@ -1,3 +1,11 @@
+# Tema 1  
+1. *Indica almenos dos desventajas de la utilización de equipos en una red con o sin servidor.*  
+* *¿Cuantos servicios necesita un SO como mínimo para ser servidor?* Servicio de comparticion de recursos, seguridad, servicios de impresión, servicios de red.  
+  
+  
+  
+  
+
 # Tema 6
 1. Desventajas sin servidor: es muy difícil compartir recursos y es mas incomodo.  
 Desventajas con servidor: si se rompe deja de dar servicios a los ordenadores y también si le entra un virus.  
