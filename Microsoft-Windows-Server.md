@@ -5,9 +5,9 @@ Enterprise: El precio esta sobre los 2.220 euros aprox. y puede tener 10 cliente
 Datacenter: El precio esta entre los 4.110 euros aprox. y puede tener 15 clientes    
 Los requisitos necesarios son:  
 
-![](http://gyazo.com/2347017bac8ebbfa6c3e400246c16006)  
+![](http://i.gyazo.com/e8c3f2b253879b9dd17a40d150871c96.png)  
 
 ## Windows Server 2012  
 El precio varia depende de que edicion escojas:  
 
-![](http://gyazo.com/ca352fe85978aaff9ef2c2e1ca83e144)
+![](http://i.gyazo.com/03079b27772c5483c91810ec2f3b90c9.png)
