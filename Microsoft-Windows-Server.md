@@ -10,4 +10,13 @@ Los requisitos necesarios son:
 ## Windows Server 2012  
 El precio varia depende de que edicion escojas:  
 
-![](http://i.gyazo.com/03079b27772c5483c91810ec2f3b90c9.png)
+![](http://i.gyazo.com/03079b27772c5483c91810ec2f3b90c9.png)  
+
+## Instalación y configuración  
+Poner contraseña para el admin  
+![](http://i.gyazo.com/f567810caf71f07c01efa9476160ed71.png)  
+Una vez puesta esperas a que prepare el escritorio  
+![](http://i.gyazo.com/b63f6fecbdbd8717722a60c1e7485000.png)  
+Cuando termine de prepararlo empezaremos a configurarlo.  
+ 
+
