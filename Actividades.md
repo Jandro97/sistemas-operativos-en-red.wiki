@@ -2,10 +2,14 @@
 1. *Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.*  
 * *¿Cuantos servicios necesita un SO como mínimo para ser servidor?* Servicio de compartición de recursos, seguridad, servicios de impresión, servicios de red.  
 * *Indica al menos dos SO en entorno cliente y dos en entorno servidor.*  
+**Cliente**: Windows XP, Windows 7  
+**Servidor**:Windows Server 2008, Ubuntu server    
 * *¿Cuantos equipos puedo integrar en una red local con o sin servidor?*  
 * *¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para este sistema operativo.*  
-* *¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server.*  
+* *¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server.* Principalmente se utiliza NTFS 
 * *Si utilizamos el sistema de archivos FAT en servidores Windows, ¿que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?*  
+**Ventajas**: utiliza menos espacio en el disco y en la memoria  
+**Desventajas**: no permite archivos superiores a 4GB  
 * *¿De que tipos son las particiones que pueden gestionar los SO de la familia Server de Windows?*  
 * *¿Puedo instalar un SO en una particion que no este activa?*  
 * *¿Se pueden redimensionar particiones durante el proceso de instalacion en Windows Server? Indica si es el caso, en que versión se puede realizar esta operacion.*  
