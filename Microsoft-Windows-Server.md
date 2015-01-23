@@ -26,12 +26,12 @@ Si la zona horaria es correcta pasaremos a configurar la red
 Al acabar volvemos a la pagina de antes y cambiamos el nombre del equipo    
 ![](http://i.gyazo.com/7bdc0036974199df78e3aa63379091dc.png)  
 ![](http://i.gyazo.com/ba6d5602cbca06754b91a9a178992c94.png)  
-Pedira reiniciar el equipo, le diremos que lo reinicia ahora.  
-Despues del reinicio buscaremos el dcpromo  
+Pedirá reiniciar el equipo, le diremos que lo reinicia ahora.  
+Después del reinicio buscaremos el dcpromo  
 ![](http://i.gyazo.com/72362f4961f4d602200d58110692f414.png)  
 Empezara a cargar  
 ![](http://i.gyazo.com/0e0b91f9f3608655d4fcca59ba5d250c.png)  
-Despues saltara un asistente  
+Después![](http://i.gyazo.com/6df2fef49d293eac225be395703a4a5c.png) saltara un asistente  
 ![](http://i.gyazo.com/b91575485552579eff0640ac814c70f1.png)  
 Le daremos a siguiente  
 ![](http://i.gyazo.com/05143674c2ef66a01d755b086b074d84.png)  
@@ -57,10 +57,16 @@ Por ultimo empezara a instalar,y le diremos que reinicie al terminar
 ![](http://i.gyazo.com/1e3ca9dc92f3d166aa41e71ac4b11f9b.png)
 Al acabar el reinicio veremos como nos a cambiado el usuario por el admin. del dominio  
 ![](http://i.gyazo.com/fd2a65795e0ceaa0062d13867f6b8ce5.png)  
-Tambien podemos comprobar como nos a cambiado el grupo de trabajo por el dominio  
+También podemos comprobar como nos a cambiado el grupo de trabajo por el dominio  
 ![](http://i.gyazo.com/0cacdcb7419fc779c09abb0070be54b2.png)  
 
-Ahora empezariamos con la configuracion del Windows 7 para que se pueda conectar al servidor.  
-   
- 
+Ahora empezaríamos con la configuración del Windows 7 para que se pueda conectar al servidor.  
+  
+Primero tenemos que cambiar el nombre del equipo  
+![](http://i.gyazo.com/c86ac8983804d6da0e9e44c14ddba156.png)  
+Para que guarde el nombre hay que reiniciar.  
+Después del reinicio hay que configurar el DNS Preferido con la IP del servidor  
+![](http://i.gyazo.com/61c17ddbd6781b130eaad884cf044b5e.png)  
+Despues de cambiar el DNS hay que cambiar en grupo de trabajo por el dominio del servidor  
+![](http://i.gyazo.com/30a29c398310d0bdd8d7d8a28dfceb40.png)
 
