@@ -22,9 +22,45 @@ Cuando termine de prepararlo empezaremos a configurarlo.
 Si la zona horaria es correcta pasaremos a configurar la red  
 ![](http://i.gyazo.com/08884f8fddfc9ba575d7bfcc4bc039c9.png)  
 ![](http://i.gyazo.com/0b85e0f8dba4142544e72386eabbfbd8.png)  
-![](http://i.gyazo.com/a7043e2bb819a1f41afb38b3f547ae81.png) 
-Al acabar volvemos a la pagina de antes y cambiamos el nombre del equipo  
+![](http://i.gyazo.com/a7043e2bb819a1f41afb38b3f547ae81.png)   
+Al acabar volvemos a la pagina de antes y cambiamos el nombre del equipo    
 ![](http://i.gyazo.com/7bdc0036974199df78e3aa63379091dc.png)  
 ![](http://i.gyazo.com/ba6d5602cbca06754b91a9a178992c94.png)  
 Pedira reiniciar el equipo, le diremos que lo reinicia ahora.  
+Despues del reinicio buscaremos el dcpromo  
+![](http://i.gyazo.com/72362f4961f4d602200d58110692f414.png)  
+Empezara a cargar  
+![](http://i.gyazo.com/0e0b91f9f3608655d4fcca59ba5d250c.png)  
+Despues saltara un asistente  
+![](http://i.gyazo.com/b91575485552579eff0640ac814c70f1.png)  
+Le daremos a siguiente  
+![](http://i.gyazo.com/05143674c2ef66a01d755b086b074d84.png)  
+Seleccionamos crear un nuevo bosque y dominio  
+![](http://i.gyazo.com/9bd29ce2bebd954589dff960a84d5b78.png)  
+Escribiremos el nombre de dominio  
+![](http://i.gyazo.com/e6cbc8b2de0a51e959aa33aa50e06a5c.png)  
+En el nivel funcional elegiremos Server 2008  
+![](http://i.gyazo.com/958dcc7499f47ce00c58c5a5bfd26958.png)  
+Las opciones adicionales las dejamos activas   
+![](http://i.gyazo.com/460ee929236b8079aaf44cf23ca68733.png)  
+Si salta esta advertencia le decimos que si  
+![](http://i.gyazo.com/ee23b677142fc01ce078838221c5a64a.png)  
+y le volvemos a decir que si  
+![](http://i.gyazo.com/204790fe0169b88f73906acf5aee8c95.png)  
+La ubicacion de la base de datos la dejamos como esta  
+![](http://i.gyazo.com/ddb9bc8704c406d79e528e59e029fd53.png)  
+El siguiente paso sera escribir una contraseña  
+![](http://i.gyazo.com/e4cdc73d035d507d3f9bd305e21a8773.png)  
+Al final te sacara un resumen de toda la configuracion  
+![](http://i.gyazo.com/3bbf0cbb3cb6606e882136292d8de2aa.png)  
+Por ultimo empezara a instalar,y le diremos que reinicie al terminar  
+![](http://i.gyazo.com/1e3ca9dc92f3d166aa41e71ac4b11f9b.png)
+Al acabar el reinicio veremos como nos a cambiado el usuario por el admin. del dominio  
+![](http://i.gyazo.com/fd2a65795e0ceaa0062d13867f6b8ce5.png)  
+Tambien podemos comprobar como nos a cambiado el grupo de trabajo por el dominio  
+![](http://i.gyazo.com/0cacdcb7419fc779c09abb0070be54b2.png)  
+
+Ahora empezariamos con la configuracion del Windows 7 para que se pueda conectar al servidor.  
+   
+ 
 
