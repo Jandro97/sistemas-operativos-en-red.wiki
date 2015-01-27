@@ -13,6 +13,18 @@ El precio varia depende de que edicion escojas:
 ![](http://i.gyazo.com/03079b27772c5483c91810ec2f3b90c9.png)  
 
 ## Instalación y configuración  
+Al comenzar te pedira el idioma que desees  
+![](http://i.gyazo.com/aa5b363392db9e302f96a2e14bdfc1ee.png)  
+Despues hay que darle a instalar  
+![](http://i.gyazo.com/79e6f5fc30f33b46f8f81b58e8fc0521.png)  
+Seguidamente te pide la clave del producto(pero hay que desactivar la casilla de abajo)  
+![](http://i.gyazo.com/96b83c731ba299cef9e0908aacb11c12.png)  
+Luego hay que elegir el sistema que queremos  
+![](http://i.gyazo.com/6e445a2a76f70a2e39bab531feb6fd79.png)  
+También hay que aceptar los términos de la licencia    
+![](http://i.gyazo.com/2cea536453bba6fff484680eab1ddc6f.png)  
+Hay que elegir el tipo de instalación que queramos  
+![](http://i.gyazo.com/f09d073899cdfe1519e57c7c7aefe8b1.png)    
 Poner contraseña para el admin  
 ![](http://i.gyazo.com/f567810caf71f07c01efa9476160ed71.png)  
 Una vez puesta esperas a que prepare el escritorio  
