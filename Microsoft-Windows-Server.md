@@ -68,5 +68,13 @@ Para que guarde el nombre hay que reiniciar.
 Después del reinicio hay que configurar el DNS Preferido con la IP del servidor  
 ![](http://i.gyazo.com/61c17ddbd6781b130eaad884cf044b5e.png)  
 Despues de cambiar el DNS hay que cambiar en grupo de trabajo por el dominio del servidor  
-![](http://i.gyazo.com/30a29c398310d0bdd8d7d8a28dfceb40.png)
-
+![](http://i.gyazo.com/30a29c398310d0bdd8d7d8a28dfceb40.png)  
+Una vez hecho esto te pedirá logearte en el servidor dentro del Windows 7 (si salta un error hay que comprobar que los adaptadores de red estan en **bridget** y no en **Nat**   
+![](http://i.gyazo.com/3ad115ac189e3ca41c5404637317b4fc.png)  
+![](http://i.gyazo.com/744fa401d456dc04d40f0dbaafd2ce38.png)  
+Te avisara de que se a unido correctamente  
+![](http://i.gyazo.com/3002dd0b5cbbab439bbd3bd4f30c6e85.png)  
+Pedira reiniciarlo  
+![](http://i.gyazo.com/597dcd3c6e3fdf8008968fb33283436b.png)  
+Después del reinicio se puede observar que te estarás logeando con el usuario conectado al servidor  
+![](http://i.gyazo.com/8f8a3e41e287c41a220f426afbb4f2d5.png)
