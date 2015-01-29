@@ -16,6 +16,27 @@
 * *¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?*  
 * *Indica que servicios o funciones estan instalados en Windows 2008 R2 Server al terminar la instalacion del SO*  
 * *¿Puedo decidir, durante el proceso de instalacion, las funciones que incorporara mi SO Windows Server? Indica esta respuesta para las dos versiones.*  
+  
+# Tema 2   
+1.*¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?*  
+* *¿Cual es la característica que determina la portabilidad de estos SO?*  
+* *¿Se puede iniciar Windows Server en modo seguro?*  
+* *Si suspendemos el equipo y se corta el suministro de corriente eléctrica, ¿que ocurre en el sistema?*  
+* *Es lo mismo un dominio que el Directorio Activo o Active Directory?*  
+* *¿Un grupo se considera unidad organizativa?*  
+* *Pon un ejemplo de un nombre completo de dominio*  
+* *¿Es lo mismo un bosque que un árbol?*  
+* *¿Cuando se crea el dominio raíz en una organización?*  
+* *¿Quien contiene la configuración del bosque?*  
+* *Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?*  
+* *Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?*  
+* *¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?*  
+* *¿Y un controlador de dominio adicional para un bosque?*  
+* *¿Que tipos de objetos se manejan normalmente en DA?*  
+* *¿De que forma se reconoce cada objeto en el sistema?*  
+* *¿Que tipos de usuarios podemos administrar desde la herramienta administracion de equipos?*  
+* *¿Es necesario configurar el servicio de DNS para dar de alta un controlador de dominio en Windows Server?*  
+
 
   
   
