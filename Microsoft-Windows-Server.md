@@ -24,9 +24,17 @@ Luego hay que elegir el sistema que queremos
 También hay que aceptar los términos de la licencia    
 ![](http://i.gyazo.com/2cea536453bba6fff484680eab1ddc6f.png)  
 Hay que elegir el tipo de instalación que queramos  
-![](http://i.gyazo.com/f09d073899cdfe1519e57c7c7aefe8b1.png)    
-Poner contraseña para el admin  
-![](http://i.gyazo.com/f567810caf71f07c01efa9476160ed71.png)  
+![](http://i.gyazo.com/f09d073899cdfe1519e57c7c7aefe8b1.png)  
+Después hay que elegir el disco donde se instalara    
+![](http://i.gyazo.com/b83e9d5c803d767d20288b330fbf0225.png)  
+Una vez escogido comenzara la instalación  
+![](http://i.gyazo.com/c3fefe82a48aa42c540d32daa8758029.png)  
+Se reiniciara y después continuara instalándose  
+![](http://i.grab.la/0511d-a04a3cf2-80c8-4fa8-8ea2-dae8434638d3.png)  
+![](http://i.gyazo.com/3570cac40b67d7ab6603e778420021a1.png)    
+Al acabar te pedirá que le cambies la contraseña  
+![](http://i.grab.la/0511d-3d5dcc58-9562-4164-99fc-48e3477c4b0c.png)    
+![](http://i.gyazo.com/f567810caf71f07c01efa9476160ed71.png)    
 Una vez puesta esperas a que prepare el escritorio  
 ![](http://i.gyazo.com/b63f6fecbdbd8717722a60c1e7485000.png)  
 Cuando termine de prepararlo empezaremos a configurarlo.  
