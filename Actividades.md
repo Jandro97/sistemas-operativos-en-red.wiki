@@ -18,7 +18,7 @@
 * *¿Puedo decidir, durante el proceso de instalacion, las funciones que incorporara mi SO Windows Server? Indica esta respuesta para las dos versiones.*  
   
 # Tema 2   
-1.*¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?*  
+1. *¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?*  
 * *¿Cual es la característica que determina la portabilidad de estos SO?*  
 * *¿Se puede iniciar Windows Server en modo seguro?*  
 * *Si suspendemos el equipo y se corta el suministro de corriente eléctrica, ¿que ocurre en el sistema?*  
