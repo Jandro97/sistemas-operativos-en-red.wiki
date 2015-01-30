@@ -97,4 +97,49 @@ Te avisara de que se a unido correctamente
 Pedira reiniciarlo  
 ![](http://i.gyazo.com/597dcd3c6e3fdf8008968fb33283436b.png)  
 Después del reinicio se puede observar que te estarás logeando con el usuario conectado al servidor  
-![](http://i.gyazo.com/8f8a3e41e287c41a220f426afbb4f2d5.png)
+![](http://i.gyazo.com/8f8a3e41e287c41a220f426afbb4f2d5.png)  
+## Escritorio remoto  
+Para configurar el escritorio remoto hay que ir a administración del servidor y darle a configurar escritorio remoto  
+![](http://i.gyazo.com/3c964c7ccb7127d6d067c2a04dcf3521.png)  
+![](http://i.gyazo.com/e9d9f2e2dea33e705c0bacf2148beec5.png)  
+Una vez dentro escogeremos la ultima opción,la de permitir solo equipos a nivel de red  
+![](http://i.gyazo.com/17033672d90f768ca540ac35b1ae3c21.png)  
+Aceptamos y ya podemos conectarnos remotamente.  
+Ahora vamos a Windows 7 y para conectarnos. Para ello le daremos a inicio y en el buscador escribimos remoto  
+![](http://i.gyazo.com/c1c2da38f8151b80416870133810c435.png)  
+Ejecutamos el programa  
+![](http://i.gyazo.com/79fd838013320f179fe16368162e9028.png)  
+y le damos a opciones, ahí escribimos el nombre del equipo al que nos conectamos y el usuario  
+![](http://i.gyazo.com/51838925a2883478d51a2484f4b313e9.png)  
+guardaremos la conexión en el escritorio para tenerla siempre a mano  
+![](http://i.gyazo.com/5f5be2f9ec0b460663122c47239f8ae2.png)  
+le damos a guardar como  
+![](http://i.gyazo.com/50ad30aa4d2ce69ccdf1b69000811b26.png)  
+![](http://i.gyazo.com/86a09b2a4ba87c993b1311dbc45ae064.png)  
+y le damos a conectar, saltara una pestaña la cual te dirá que pongas las contraseñas    
+![](http://i.gyazo.com/ca8f77a274ab258007b2180bb75b98d3.png)  
+La escribimos y empezara la conexión, si durante la conexión salta este mensaje le diremos que si  
+![](http://i.gyazo.com/efea0a543188fb2e9428b9b68a50f78d.png)  
+Seguirá conectando y al final se abrirá una pestaña en la cual veremos la pantalla del servidor.  
+![](http://i.gyazo.com/d6ff08a0bb9afe6b06b5475bd298d858.png)  
+## Crear una unidad organizativa en Windows Server  
+Para crear una OU tenemos que ir a funciones  
+![](http://i.gyazo.com/80ed65b9793abc8caaefc3c839522e9d.png)  
+luego a servicios de dominio de Active Directory  
+![](http://i.gyazo.com/8d3227bc95c52f7919361f4003f2b103.png)  
+y despues a usuarios y equipos de Active Directory, y nos metemos en nuestro dominio      
+![](http://i.gyazo.com/64dbed5937cae0981fe80d9b6ed4bf37.png)    
+![](http://i.gyazo.com/e41ac8e4dfc3fe5adf19a99e34d1c661.png)  
+y dentro de aquí le damos al botón derecho y añadimos una nueva OU  
+![](http://i.gyazo.com/b54d1423c5a1d90da254dd75b1eadb90.png)  
+![](http://i.gyazo.com/3767cea3b8539adbde5b37badfdf1c56.png)  
+una vez creada crearemos dentro de esta dos ou más para los usuarios y ordenadores  
+![](http://i.gyazo.com/62b83bc8d5ae9e41c42e89fb42df0e0e.png)  
+![](http://i.gyazo.com/bf62c38e413ea913a75882e839545852.png)  
+![](http://i.gyazo.com/50e4c70e549c8e4c11bcfe6ac6fd9554.png)  
+## Crear Usuarios en la OU  
+  
+ 
+
+
+  
