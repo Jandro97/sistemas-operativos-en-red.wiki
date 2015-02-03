@@ -138,6 +138,13 @@ una vez creada crearemos dentro de esta dos ou más para los usuarios y ordenado
 ![](http://i.gyazo.com/bf62c38e413ea913a75882e839545852.png)  
 ![](http://i.gyazo.com/50e4c70e549c8e4c11bcfe6ac6fd9554.png)  
 ## Crear Usuarios en la OU  
+Para crear usuarios hay que estar dentro de TmUsers y hacer boton derecho, nuevo, usuario  
+![](http://i.gyazo.com/7509002eb5e0d6740c8640b083b3083e.png)  
+Saltara un asistente  
+![](http://i.gyazo.com/13c1c87b5919bc03ebbd22b87d5de542.png)  
+![](http://i.gyazo.com/65fc5417cf0160cfe5c3215cc2d68b91.png)    
+Y a partir de ahi se rellena con los datos deseados y se repite tantas veces como haga falta  
+
   
  
 
