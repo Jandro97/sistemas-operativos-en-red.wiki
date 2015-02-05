@@ -143,7 +143,8 @@ Para crear usuarios hay que estar dentro de TmUsers y hacer boton derecho, nuevo
 Saltara un asistente  
 ![](http://i.gyazo.com/13c1c87b5919bc03ebbd22b87d5de542.png)  
 ![](http://i.gyazo.com/65fc5417cf0160cfe5c3215cc2d68b91.png)    
-Y a partir de ahi se rellena con los datos deseados y se repite tantas veces como haga falta  
+Y a partir de ahi se rellena con los datos deseados y se repite tantas veces como haga falta.  
+Tambien para añadir ordenadores se hace lo mismo, claramente cambiando antes de carpeta y estando en TmComputers, boton derecho, nuevo, equipo.     
 
   
  
