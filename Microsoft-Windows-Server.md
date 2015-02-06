@@ -146,6 +146,13 @@ Saltara un asistente
 Y a partir de ahi se rellena con los datos deseados y se repite tantas veces como haga falta.  
 Tambien para añadir ordenadores se hace lo mismo, claramente cambiando antes de carpeta y estando en TmComputers, boton derecho, nuevo, equipo.  
 ![](http://i.gyazo.com/c801c5196541c14c212194cadc8ad711.png)  
+Tambien Puedes arrastrar ordenadores que ya tenias (en computers) hasta TfComputers  
+![](http://i.gyazo.com/9d6fd0773d41c11ac6e6f5b84d726035.png)  
+Si se hace de esta forma saltara una advertencia, se dira que si  
+![](http://i.gyazo.com/301987166d23a9f7206e62e5d5a6301f.png)  
+Para crear un grupo se hace de la misma forma: boton derecho, nuevo, grupo.  
+![](http://i.gyazo.com/bbddbf4bbc849278dcd22d250c870d9e.png)  
+  
 
 
   
