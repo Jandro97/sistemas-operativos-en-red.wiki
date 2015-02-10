@@ -36,9 +36,15 @@
 * *¿De que forma se reconoce cada objeto en el sistema?*  
 * *¿Que tipos de usuarios podemos administrar desde la herramienta administracion de equipos?*  
 * *¿Es necesario configurar el servicio de DNS para dar de alta un controlador de dominio en Windows Server?*  
-
-
   
+## Tema 3  
+1.*¿Con que herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?*  
+* *¿En que equipo de la red podran iniciar sesion estos usuarios?*  
+* *Cuando tenemos promovido un equipo Windows Server a controlador de dominio,¿podemos crear usuarios locales para iniciar sesion en el equipo?*  
+* *¿Desde donde podemos crear grupos en el Directorio Archivo?*  
+* *¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados por el sistema?*  
+* *¿Cuantos grupos podemos crear en un equipo con Directorio Activo?*  
+
   
   
 
