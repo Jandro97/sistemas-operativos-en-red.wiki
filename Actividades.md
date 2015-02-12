@@ -38,12 +38,26 @@
 * *¿Es necesario configurar el servicio de DNS para dar de alta un controlador de dominio en Windows Server?*  
   
 ## Tema 3  
-1.*¿Con que herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?*  
+1. *¿Con que herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?*  
 * *¿En que equipo de la red podran iniciar sesion estos usuarios?*  
 * *Cuando tenemos promovido un equipo Windows Server a controlador de dominio,¿podemos crear usuarios locales para iniciar sesion en el equipo?*  
 * *¿Desde donde podemos crear grupos en el Directorio Archivo?*  
 * *¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados por el sistema?*  
 * *¿Cuantos grupos podemos crear en un equipo con Directorio Activo?*  
+* *Si eliminamos un grupo de usuarios, ¿eliminamos los usuarios que pertenecen al mismo?*  
+* *¿Podemos añadir grupos a otros grupos de usuarios?*  
+* *¿Podemos tener creados dos grupos con el mismo nombre en dos unidades organizativas diferentes?*  
+* *¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?*  
+* *¿Para que sirve el nombre NetBios de un usuario de Directorio Activo?*  
+* *¿Que ocurre si modificamos el login de un usuario de Directorio Activo?*  
+* *¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?*  
+* *Si una cuenta de usuario esta deshabilitada, ¿este podrá iniciar sesión en el sistema?*  
+* *¿Es obligatorio configurar el servicio de DNS para que los usuarios se puedan validar en el dominio?*  
+* *¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?*  
+* *¿Quienes pueden establecer relaciones de confianza entre estos dominios?*  
+* *Si montamos una relación de confianza bidireccional del **dominio 1** con el **dominio 2** y del **dominio 2** con el **dominio 3**¿que implicaciones tendrá este proceso?*  
+* *¿Cuantas plantillas de usuario se pueden crear en un Directorio Activo*  
+
 
   
   
