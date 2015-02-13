@@ -58,7 +58,7 @@
 * *Si montamos una relación de confianza bidireccional del **dominio 1** con el **dominio 2** y del **dominio 2** con el **dominio 3**¿que implicaciones tendrá este proceso?*  
 * *¿Cuantas plantillas de usuario se pueden crear en un Directorio Activo*  
 * *Si eliminamos la plantilla de usuario con la que hemos creado otros usuarios,¿estos se eliminan también?*  
-* *¿Se puede utilizar el nombre **paco/user** como nombre de usuario de Directorio Activo?*  
+* *¿Se puede utilizar el nombre* **paco/user** *como nombre de usuario de Directorio Activo?*  
 * *¿Quienes pueden establecer delegaciones de uso y administración de dominios?*  
 * *Una vez realizada la delegacion de control,¿se podra administrar un dominio desde un cliente?*  
   
@@ -69,7 +69,7 @@
 * *¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?*  
 * *¿Podemos integrar un equipo en dos dominios deiferentes?*  
 * *¿Se puede iniciar sesión en modo local si el equipo cliente esta unido a un dominio?*  
-* *¿El inicio de sesion ** yaiza@midominio.es ** es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
+* *¿El inicio de sesion* **yaiza@midominio.es** *es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
 * * Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?*  
 * *¿Y con otro usuario de dominio?*  
 * *¿Se puede iniciar sesion en un dominio con un usuario local del equipo?*  
