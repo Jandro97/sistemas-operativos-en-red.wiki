@@ -12,30 +12,51 @@ Servicio de compartición de recursos, seguridad, servicios de impresión, servi
   en una red de clase B alrededor de 65.000  
   en una red de clase C alrededor de 260  
 * *¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para este sistema operativo.*  
+Procesador min.= 1GHz  
+Memoria min.= 512 MB de RAM  
+Espacio en disco disponible= 8GB  
 * *¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server.* Principalmente se utiliza NTFS 
 * *Si utilizamos el sistema de archivos FAT en servidores Windows, ¿que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?*  
 **Ventajas**: utiliza menos espacio en el disco y en la memoria  
 **Desventajas**: no permite archivos superiores a 4GB  
 * *¿De que tipos son las particiones que pueden gestionar los SO de la familia Server de Windows?*  
+Primarias, Logicas y Extendidas    
 * *¿Puedo instalar un SO en una particion que no este activa?*  
+No, no se puede    
 * *¿Se pueden redimensionar particiones durante el proceso de instalacion en Windows Server? Indica si es el caso, en que versión se puede realizar esta operacion.*  
+  Sí, se pueden redimensionar durante el proceso de instalación.Las versiones son server 2003 y 2008  
 * *¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?*  
+Si    
 * *Indica que servicios o funciones estan instalados en Windows 2008 R2 Server al terminar la instalacion del SO*  
+Servidor Web, de aplicaciones, de impresoras, servicios de dominio de Directorio Activo, servidor DHCP, DNS, de fax, de archivos, de acceso y politicas de red y terminal services.    
 * *¿Puedo decidir, durante el proceso de instalacion, las funciones que incorporara mi SO Windows Server? Indica esta respuesta para las dos versiones.*  
+Si, se puede hacer en ambas versiones.    
   
 # Tema 2   
 1. *¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?*  
+Si    
 * *¿Cual es la característica que determina la portabilidad de estos SO?*  
+Es que pueden trabajar en varias plataformas  
 * *¿Se puede iniciar Windows Server en modo seguro?*  
+  Sí, pulsando la tecla F8  
 * *Si suspendemos el equipo y se corta el suministro de corriente eléctrica, ¿que ocurre en el sistema?*  
+Saltará un mensaje para que especifiques porqué se ha apagado el equipo, aparte de iniciarse Server con las herramientas de diagnostico.  
 * *Es lo mismo un dominio que el Directorio Activo o Active Directory?*  
+Si, dominio es lo mismo que directorio activo
 * *¿Un grupo se considera unidad organizativa?*  
+No, un grupo es una agrupación de objetos, y una UO intregra dentro de ella objetos y otras UO.    
 * *Pon un ejemplo de un nombre completo de dominio*  
+www.serverjandro.com    
 * *¿Es lo mismo un bosque que un árbol?*  
+No, un bosque son un conjunto de arboles; un árbol es un conjunto de uno o más dominios  
 * *¿Cuando se crea el dominio raíz en una organización?*  
+Cuando se crea el directorio activo  
 * *¿Quien contiene la configuración del bosque?*  
+El directorio activo. Ya que es el que contiene todas las carpetas donde se guarda la información del dominio.
 * *Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?*  
+Subdominios de otros dominios u otra infraestructura de árbol de dominio.  
 * *Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?*  
+Lo primero es ejecutar el comando dcpromo,  seleccionar la opción, crear un dominio nuevo en un bosque nuevo...
 * *¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?*  
 * *¿Y un controlador de dominio adicional para un bosque?*  
 * *¿Que tipos de objetos se manejan normalmente en DA?*  
