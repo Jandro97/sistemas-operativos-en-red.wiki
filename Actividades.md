@@ -1,10 +1,16 @@
 # Tema 1  
 1. *Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.*  
-* *¿Cuantos servicios necesita un SO como mínimo para ser servidor?* Servicio de compartición de recursos, seguridad, servicios de impresión, servicios de red.  
+A) Una de las desventajas de la utilizacion de equipos en una red con servidor es que cuando el servidor se cae, a   todos los equipos conectados a este servidor les afecta.  
+B) Una desventaja de utilizar equipos en una red sin servidor es que no se pueden compartir datos, hay un riesgo mucho mayor de perdida de informacion y los sistemas de seguridad son casi inexistentes.  
+* *¿Cuantos servicios necesita un SO como mínimo para ser servidor?*  
+Servicio de compartición de recursos, seguridad, servicios de impresión, servicios de red.    
 * *Indica al menos dos SO en entorno cliente y dos en entorno servidor.*  
 **Cliente**: Windows XP, Windows 7  
 **Servidor**:Windows Server 2008, Ubuntu server    
 * *¿Cuantos equipos puedo integrar en una red local con o sin servidor?*  
+  en una red de clase A alrededor de 16.000.000  
+  en una red de clase B alrededor de 65.000  
+  en una red de clase C alrededor de 260  
 * *¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para este sistema operativo.*  
 * *¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server.* Principalmente se utiliza NTFS 
 * *Si utilizamos el sistema de archivos FAT en servidores Windows, ¿que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?*  
