@@ -123,45 +123,83 @@ No, cuando forma parte de un dominio, no puede formar parte de un grupo de traba
 * *¿Que hay que tener en cuenta antes de integrar un cliente en un dominio?*  
 El nombre de cada equipo de la misma red tiene que ser diferente, la dirección ip de cada equipo dentro de una misma dirección no puede ser la misma y la máscara de subred de los equipos en una misma red debe ser la misma.    
 * *¿De que formas se pueden unir clientes Windows a un dominio con windows Server?*  
+En mi PC , cambiar el nombre del equipo, id de red y siguiendo el asistente, al reiniciar, podrás entrar en dicho dominio    
 * *¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?*  
-* *¿Podemos integrar un equipo en dos dominios deiferentes?*  
+Si, si no tiene la ip valida, no podrá integrarse en el dominio    
+* *¿Podemos integrar un equipo en dos dominios diferentes?*  
+Si, teniendo un usuario en cada dominio    
 * *¿Se puede iniciar sesión en modo local si el equipo cliente esta unido a un dominio?*  
+Si, lo unico que hay que hacer es cambiar el usuario      
 * *¿El inicio de sesion* **yaiza@midominio.es** *es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
+Si, en Windows xp, vista y 7  
 * * Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?*  
+No, con un cliente solo podremos iniciar sesión una sola vez, tenemos que cerrar sesión del dominio y entrar de modo local      
 * *¿Y con otro usuario de dominio?*  
+Tampoco, tenemos que cerrar siempre sesión para poder entrar con otro     
 * *¿Se puede iniciar sesion en un dominio con un usuario local del equipo?*  
+No    
 * *Cuando compartimos un recurso de un controlador de dominio,¿estamos asignando permisos sobre el mismo?*  
+Los permisos los asigna el equipo automaticamente    
 * *¿Es cierto que los permisos sobre un recurso solamente se pueden aplicar cuando este esta compartiendo?*  
+No, los permisos pueden asignarse en cualquier momento    
 * *¿Que implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?*  
+Puede controlar el dominio y modificiar todo lo que quiera sobre el dominio ya que tiene el control total    
 * *Si un usuario tiene concedido el permiso de lectura sobre una carpeta compartida en el dominio,¿pueden crear nuevas carpetas dentro del mismo?*  
+No, porque el permiso es solo que pueda leer el contenido de la carpeta no tiene permiso para crear o midificar    
 * *¿Que grupo por defecto tiene concedidos permisos sobre cualquier recurso del dominio?*  
+Los Grupos de Adminstradores    
 * *¿Puede cualquier usuario local compartir recursos del equipo cliente con los usuarios del dominio?*  
+Solo el administrador tiene los privilegios suficientes para poder hacer eso   
 * *¿Que particularidad tienen los recursos compartidos cuyo nombre termina en $?*  
+No pueden ser vistos en la red    
 * *¿Que recursos se dan a compartir inmediatamente despues de la instalación y promocion a controlador de dominio de un equipo con Windows Server?*  
+ADMIN$, IPC$, NETLOGON, PRINT$, SYSVOL y C$    
 * *Cuando compartimos un recurso de un cliente que usuarios podran acceder a el: locales o usuarios del dominio?*  
+Al haber compartido el recurso en el dominio los usuarios del dominio pueden acceder a el. Si el recurso ha sido compartido solo en el equipo solo los usuarios locales pueden acceder a el    
   
 ## Tema 5  
 1. *¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?*  
+Si, se puede asignar a todos los usuarios que se quieran del dominio    
 * *¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado a un dominio?*  
+No, ya que los usuarios locales solo se pueden usar dentro del equipo local    
 * *¿Donde se guardan los perfiles moviles de usuario, en el equipo cliente o en el servidor?*  
+En el equipo servidor    
 * *¿Que indica la variable de entrono %username%?*  
+Indicará el nombre con el que se creará el perfil dentro de la carpeta Perfiles    
 * *¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server?*  
-* *¿Se puede modificar la ubicación del archivo de paginacion en Windows Server?*  
+La memoria Virtual    
+* *¿Se puede modificar la ubicación del archivo de paginación en Windows Server?*  
+Sí, pero no es conveniente    
 * *¿En que disco es conveniente ubicar el archivo de paginación de Windows Server?*  
+En el más rápido de los discos que halla    
 * *¿Que usuarios pueden administrar la gestión de cuotas de disco?*  
+Los administradores y los administradores del dominio    
 * *¿Cuanto espacio de disco se puede utilizar cualquier usuario del dominio sobre un recurso compartido que esta en el controlador de dominio?*  
+Tanto como haya en el dominio    
 * *¿De que forma podemos saber cuando un usuario ha excedido la cuota de disco que tiene asignada?*  
+Según lo que se haya indicado que aparezca cuando le indicamos el limite    
 * *Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1 MB,¿cuanta información podrá almacenar en cada carpeta?*  
+1 Mb entre las 2 carpetas    
 * *¿De que formas podemos ejecutar el administrador de tareas en Windows Server?*  
+Control+Alt+Supr o sobre la barra de tareas y haciendo clic con el botón derecho del ratón en Administrador de tareas    
 * *¿Como se puede detener un proceso en Windows Server?*  
+Con el administrador de tareas    
 * *¿Se pueden detener todos los servicios que están en ejecución en Windows Server?*  
+Los del SO no    
 * *Si un servicio no se puede detener,¿a que puede ser debido?*  
+Que sea del SO    
 * *¿En que ubicaciones se pueden hacer copias de seguridad completas de Windows Server?*  
+En discos en el cual quepa el tamaño de la copia    
 * *¿Para que se etiqueta un disco de copia de seguridad en Windows Server?*  
+Para identificar el servidor de origen y el intervalo de las fechas de realización de copias de seguridad    
 * *¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de identicas caracteristicas a aquel en el que se realizo una copia de seguridad completa de Windows Server?*  
+Si    
 * *¿Es conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?*  
+Dependiendo del caso, si la persona utiliza las mismas aplicaciones si, pero si cada vez utiliza una distinta no es recomendable    
 * *¿Se pueden asociar las tareas programadas a eventos del sistema?*  
+Si que se pueden asociar    
 * *¿Podemos hacer que una tarea programada apague el sistema?*  
+Si que se puede hacer, poniéndole el comando shutdown a la tarea    
 
 # Tema 6
 1. Desventajas sin servidor: es muy difícil compartir recursos y es mas incomodo.  
