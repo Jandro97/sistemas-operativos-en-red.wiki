@@ -56,42 +56,72 @@ El directorio activo. Ya que es el que contiene todas las carpetas donde se guar
 * *Cuando agregamos nuevos dominios, ¿que tipo de elemento añadimos a la infraestructura de DA?*  
 Subdominios de otros dominios u otra infraestructura de árbol de dominio.  
 * *Para crear una nueva estructura de dominio, ¿que pasos tenemos que seguir?*  
-Lo primero es ejecutar el comando dcpromo,  seleccionar la opción, crear un dominio nuevo en un bosque nuevo...
+Lo primero es ejecutar el comando dcpromo,  seleccionar la opción, crear un dominio nuevo en un bosque nuevo, escribir el FQDN y seguir todos los pasos  
 * *¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?*  
+Si, añadiendo nuevos subdominios    
 * *¿Y un controlador de dominio adicional para un bosque?*  
+Si, añadiendo nuevos árboles a dicho bosque  
 * *¿Que tipos de objetos se manejan normalmente en DA?*  
+Usuarios globales, los grupos, equipos y unidades organizativas    
 * *¿De que forma se reconoce cada objeto en el sistema?*  
+Por los nombres que les ponemos    
 * *¿Que tipos de usuarios podemos administrar desde la herramienta administracion de equipos?*  
+Si tenemos instalado el active directory, solo podremos administrar usuarios globales, si no está instalado, solo se podrán administrar usuarios locales.  
 * *¿Es necesario configurar el servicio de DNS para dar de alta un controlador de dominio en Windows Server?*  
+Sí, hay que configurarlo para que llame al localhost, ya que el controlador de dominio, será el que administre los DNS   
   
 ## Tema 3  
 1. *¿Con que herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?*  
+Con la herramienta de administración de equipos.   
 * *¿En que equipo de la red podran iniciar sesion estos usuarios?*  
+En el Local    
 * *Cuando tenemos promovido un equipo Windows Server a controlador de dominio,¿podemos crear usuarios locales para iniciar sesion en el equipo?*  
+No, no se podrán crear usuarios locales, sólo globales y estos también podrán entrar en el equipo    
 * *¿Desde donde podemos crear grupos en el Directorio Archivo?*  
+En la herramienta usuarios y grupos del active directory, en  unidades organizativas    
 * *¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados por el sistema?*  
+No es necesario; en cualquier UO se pueden crear    
 * *¿Cuantos grupos podemos crear en un equipo con Directorio Activo?*  
+No hay limite, los que queramos    
 * *Si eliminamos un grupo de usuarios, ¿eliminamos los usuarios que pertenecen al mismo?*  
 * *¿Podemos añadir grupos a otros grupos de usuarios?*  
+No los usuarios se van del grupo, pero siguen siendo usuarios    
 * *¿Podemos tener creados dos grupos con el mismo nombre en dos unidades organizativas diferentes?*  
+No, porque te dice que ya existe.   
 * *¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?*  
+Si, no puede haber un usuario sin contraseña    
 * *¿Para que sirve el nombre NetBios de un usuario de Directorio Activo?*  
+Para identificarse    
 * *¿Que ocurre si modificamos el login de un usuario de Directorio Activo?*  
+Que se cambiara el nombre de inicio de sesión    
 * *¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?*  
+No, el nombre nunca puede ser el mismo    
 * *Si una cuenta de usuario esta deshabilitada, ¿este podrá iniciar sesión en el sistema?*  
+No, solo se puede iniciar sesion con la cuenta activada    
 * *¿Es obligatorio configurar el servicio de DNS para que los usuarios se puedan validar en el dominio?*  
+No, no es necesario, ya que el dominio ya está validado con el active directory.    
 * *¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?*  
+Si, porque para poder establecer una relación de confianza habrá que tener configurado el servicio dns    
 * *¿Quienes pueden establecer relaciones de confianza entre estos dominios?*  
+Los administradores de la red    
 * *Si montamos una relación de confianza bidireccional del **dominio 1** con el **dominio 2** y del **dominio 2** con el **dominio 3**¿que implicaciones tendrá este proceso?*  
+Que el dominio 1 y el dominio 3, también tendrán una relación de confianza    
 * *¿Cuantas plantillas de usuario se pueden crear en un Directorio Activo*  
+Las que uno quiera, no hay limite    
 * *Si eliminamos la plantilla de usuario con la que hemos creado otros usuarios,¿estos se eliminan también?*  
+No, si se elimina la plantilla será como eliminar un único usuario, los otros no se eliminaran    
 * *¿Se puede utilizar el nombre* **paco/user** *como nombre de usuario de Directorio Activo?*  
+No, los caracteres especiales no están permitidos a la hora de poner el nombre    
 * *¿Quienes pueden establecer delegaciones de uso y administración de dominios?*  
+Los administradores de red    
 * *Una vez realizada la delegacion de control,¿se podra administrar un dominio desde un cliente?*  
+Si, con permisos de administrador    
   
 ## Tema 4
-1. *Una vez que tenemos integrado un equipo en un dominio,¿podemos configurarlo para que forme solamente parte de un grupo de trabajo?*  
+1. *Una vez que tenemos integrado un equipo en un dominio,¿podemos configurarlo para que forme solamente parte de un grupo de trabajo?*   
+No, cuando forma parte de un dominio, no puede formar parte de un grupo de trabajo     
 * *¿Que hay que tener en cuenta antes de integrar un cliente en un dominio?*  
+El nombre de cada equipo de la misma red tiene que ser diferente, la dirección ip de cada equipo dentro de una misma dirección no puede ser la misma y la máscara de subred de los equipos en una misma red debe ser la misma.    
 * *¿De que formas se pueden unir clientes Windows a un dominio con windows Server?*  
 * *¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?*  
 * *¿Podemos integrar un equipo en dos dominios deiferentes?*  
