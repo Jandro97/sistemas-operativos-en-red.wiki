@@ -57,10 +57,54 @@
 * *¿Quienes pueden establecer relaciones de confianza entre estos dominios?*  
 * *Si montamos una relación de confianza bidireccional del **dominio 1** con el **dominio 2** y del **dominio 2** con el **dominio 3**¿que implicaciones tendrá este proceso?*  
 * *¿Cuantas plantillas de usuario se pueden crear en un Directorio Activo*  
-
-
+* *Si eliminamos la plantilla de usuario con la que hemos creado otros usuarios,¿estos se eliminan también?*  
+* *¿Se puede utilizar el nombre **paco/user** como nombre de usuario de Directorio Activo?*  
+* *¿Quienes pueden establecer delegaciones de uso y administración de dominios?*  
+* *Una vez realizada la delegacion de control,¿se podra administrar un dominio desde un cliente?*  
   
+## Tema 4
+1. *Una vez que tenemos integrado un equipo en un dominio,¿podemos configurarlo para que forme solamente parte de un grupo de trabajo?*  
+* *¿Que hay que tener en cuenta antes de integrar un cliente en un dominio?*  
+* *¿De que formas se pueden unir clientes Windows a un dominio con windows Server?*  
+* *¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?*  
+* *¿Podemos integrar un equipo en dos dominios deiferentes?*  
+* *¿Se puede iniciar sesión en modo local si el equipo cliente esta unido a un dominio?*  
+* *¿El inicio de sesion **yaiza@midominio.es** es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
+* * Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?*  
+* *¿Y con otro usuario de dominio?*  
+* *¿Se puede iniciar sesion en un dominio con un usuario local del equipo?*  
+* *Cuando compartimos un recurso de un controlador de dominio,¿estamos asignando permisos sobre el mismo?*  
+* *¿Es cierto que los permisos sobre un recurso solamente se pueden aplicar cuando este esta compartiendo?*  
+* *¿Que implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?*  
+* *Si un usuario tiene concedido el permiso de lectura sobre una carpeta compartida en el dominio,¿pueden crear nuevas carpetas dentro del mismo?*  
+* *¿Que grupo por defecto tiene concedidos permisos sobre cualquier recurso del dominio?*  
+* *¿Puede cualquier usuario local compartir recursos del equipo cliente con los usuarios del dominio?*  
+* *¿Que particularidad tienen los recursos compartidos cuyo nombre termina en $?*  
+* *¿Que recursos se dan a compartir inmediatamente despues de la instalación y promocion a controlador de dominio de un equipo con Windows Server?*  
+* *Cuando compartimos un recurso de un cliente que usuarios podran acceder a el: locales o usuarios del dominio?*  
   
+## Tema 5  
+1. *¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?*  
+* *¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado a un dominio?*  
+* *¿Donde se guardan los perfiles moviles de usuario, en el equipo cliente o en el servidor?*  
+* *¿Que indica la variable de entrono %username%?*  
+* *¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server?*  
+* *¿Se puede modificar la ubicación del archivo de paginacion en Windows Server?*  
+* *¿En que disco es conveniente ubicar el archivo de paginación de Windows Server?*  
+* *¿Que usuarios pueden administrar la gestión de cuotas de disco?*  
+* *¿Cuanto espacio de disco se puede utilizar cualquier usuario del dominio sobre un recurso compartido que esta en el controlador de dominio?*  
+* *¿De que forma podemos saber cuando un usuario ha excedido la cuota de disco que tiene asignada?*  
+* *Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1 MB,¿cuanta información podrá almacenar en cada carpeta?*  
+* *¿De que formas podemos ejecutar el administrador de tareas en Windows Server?*  
+* *¿Como se puede detener un proceso en Windows Server?*  
+* *¿Se pueden detener todos los servicios que están en ejecución en Windows Server?*  
+* *Si un servicio no se puede detener,¿a que puede ser debido?*  
+* *¿En que ubicaciones se pueden hacer copias de seguridad completas de Windows Server?*  
+* *¿Para que se etiqueta un disco de copia de seguridad en Windows Server?*  
+* *¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de identicas caracteristicas a aquel en el que se realizo una copia de seguridad completa de Windows Server?*  
+* *¿Es conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?*  
+* *¿Se pueden asociar las tareas programadas a eventos del sistema?*  
+* *¿Podemos hacer que una tarea programada apague el sistema?*  
 
 # Tema 6
 1. Desventajas sin servidor: es muy difícil compartir recursos y es mas incomodo.  
