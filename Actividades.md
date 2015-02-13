@@ -69,7 +69,7 @@
 * *¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?*  
 * *¿Podemos integrar un equipo en dos dominios deiferentes?*  
 * *¿Se puede iniciar sesión en modo local si el equipo cliente esta unido a un dominio?*  
-* *¿El inicio de sesion **yaiza@midominio.es** es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
+* *¿El inicio de sesion ** yaiza@midominio.es ** es un nombre de inicio de sesion valido?¿En que tipo de cliente Windows?*  
 * * Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?*  
 * *¿Y con otro usuario de dominio?*  
 * *¿Se puede iniciar sesion en un dominio con un usuario local del equipo?*  
