@@ -50,8 +50,9 @@ Pedirá reiniciar el equipo, le diremos que lo reinicia ahora.
 Después del reinicio buscaremos el dcpromo  
 ![](http://i.gyazo.com/72362f4961f4d602200d58110692f414.png)  
 Empezara a cargar  
-![](http://i.gyazo.com/0e0b91f9f3608655d4fcca59ba5d250c.png)  
-Después![](http://i.gyazo.com/6df2fef49d293eac225be395703a4a5c.png) saltara un asistente  
+![](http://i.gyazo.com/0e0b91f9f3608655d4fcca59ba5d250c.png)    
+Después saltara un asistente  
+![](http://i.gyazo.com/6df2fef49d293eac225be395703a4a5c.png)    
 ![](http://i.gyazo.com/b91575485552579eff0640ac814c70f1.png)  
 Le daremos a siguiente  
 ![](http://i.gyazo.com/05143674c2ef66a01d755b086b074d84.png)  
